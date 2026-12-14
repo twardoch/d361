@@ -2,7 +2,7 @@
 
 *A story of automated documentation tools, featuring humans, LLMs, and offline access*
 
----
+______________________________________________________________________
 
 ## Chapter 1: The Beginning (February 27, 2025)
 
@@ -20,13 +20,14 @@ class D361:
 The first commit (`a6070ce`) on February 27th was unexpectedly complete – 925 lines across 11 files, with GitHub Actions workflows and a proper Python package structure. This wasn’t just a prototype; it had real intent behind it.
 
 Key features from the start:
+
 - **GitHub Workflows**: Automated CI/CD setup.
 - **Python Packaging**: `pyproject.toml` with standard configurations.
 - **Pre-commit Hooks**: Basic code formatting and linting checks.
 
 The structure showed early planning for enterprise-grade documentation processing.
 
----
+______________________________________________________________________
 
 ## Chapter 2: Major Improvements (February 28, 2025)
 
@@ -46,8 +47,8 @@ async with setup_browser(headless=False) as browser:
 This update introduced the **Three-Phase Approach**:
 
 1. **PREP**: Parse sitemaps to find documentation structure.
-2. **FETCH**: Download content using browser automation.
-3. **BUILD**: Generate unified offline documentation.
+1. **FETCH**: Download content using browser automation.
+1. **BUILD**: Generate unified offline documentation.
 
 ### Browser Automation
 
@@ -63,7 +64,7 @@ async def expand_all_items(tree_element, page):
     # Click expand buttons with fallback strategies
 ```
 
----
+______________________________________________________________________
 
 ## Chapter 3: System Updates (June-July 2025)
 
@@ -91,12 +92,13 @@ strategy:
 ```
 
 New features:
+
 - **PyInstaller support** for standalone binaries
 - **Semantic versioning** via git tags
 - **Cross-platform releases**
 - **Reliable installation scripts**
 
----
+______________________________________________________________________
 
 ## Chapter 4: Plugin System Development (March-August 2025)
 
@@ -120,6 +122,7 @@ d361/
 The `PLAN.md` outlined a vision: transform D361 into a **Document360 → MkDocs conversion toolkit**.
 
 Planned enhancements over 10 weeks:
+
 - Material theme support
 - Plugin architecture
 - Template system
@@ -129,10 +132,11 @@ Planned enhancements over 10 weeks:
 
 Development followed a clear pattern:
 
-**Humans handled**: Vision, architecture, real-world requirements  
-**AI assisted with**: Implementation, documentation, code organization  
+**Humans handled**: Vision, architecture, real-world requirements\
+**AI assisted with**: Implementation, documentation, code organization
 
 Example commit messages:
+
 ```bash
 # Human
 "Enhance navigation extraction, content processing, and file generation"
@@ -141,7 +145,7 @@ Example commit messages:
 "feat(build): add build system, testing, and release automation"
 ```
 
----
+______________________________________________________________________
 
 ## Chapter 5: Technical Features
 
@@ -150,10 +154,10 @@ Example commit messages:
 D361 uses a **five-strategy approach** for parsing sitemaps:
 
 1. **Direct Navigation**
-2. **Stealth Browser**
-3. **HTTP Direct**
-4. **Robots.txt Discovery**
-5. **Google Cache**
+1. **Stealth Browser**
+1. **HTTP Direct**
+1. **Robots.txt Discovery**
+1. **Google Cache**
 
 ```python
 urls = await parse_sitemap(
@@ -193,13 +197,14 @@ async def extract_page_content(page, url):
     return {"title": title, "content": content, "markdown": markdown}
 ```
 
----
+______________________________________________________________________
 
 ## Chapter 6: Current Status and Future Goals
 
 ### As of Version 2.2.3
 
 D361 now includes:
+
 - 25+ Python modules in a clean architecture
 - Multi-format output (HTML, Markdown, combined)
 - Browser automation for complex UIs
@@ -220,17 +225,17 @@ The `TODO.md` lists 75 items for improving Document360 → MkDocs conversion:
 
 These are measurable engineering goals, not vague ideas.
 
----
+______________________________________________________________________
 
 ## Epilogue: Human-AI Software Development
 
 ### What D361 Shows Us
 
 1. **Architecture First**: Clean structure from the start.
-2. **Documentation Matters**: README and guides are part of the process.
-3. **AI as Assistant**: Automates repetitive tasks; humans guide direction.
-4. **Performance Built-In**: Designed for speed, not patched later.
-5. **Real-World Focus**: Handles browser quirks and network issues.
+1. **Documentation Matters**: README and guides are part of the process.
+1. **AI as Assistant**: Automates repetitive tasks; humans guide direction.
+1. **Performance Built-In**: Designed for speed, not patched later.
+1. **Real-World Focus**: Handles browser quirks and network issues.
 
 ### Human Decisions
 
@@ -249,10 +254,10 @@ Goal: **Convert any Document360 site into a fast, offline-capable documentation 
 
 With its track record, that goal is likely within reach.
 
----
+______________________________________________________________________
 
 *The development of D361 continues with each commit, test, and user. It’s software built to solve real problems, combining human planning with AI assistance to make documentation more accessible.*
 
-**Current Version**: `v2.2.3`  
-**Next Milestone**: MkDocs support  
+**Current Version**: `v2.2.3`\
+**Next Milestone**: MkDocs support\
 **Goal**: Reliable offline documentation for everyone

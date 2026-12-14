@@ -7,6 +7,7 @@ tags (`vX.Y.Z`) via `hatch-vcs`.
 ## [2.2.10] - 2026-07-05
 
 ### Fixed
+
 - Config hot-reload crashed with `TypeError: 'NoneType' object is not callable`
   when `watchdog` was absent. `watchdog` is now a declared dependency, and
   `EnvironmentLoader.start_hot_reload` degrades to a logged no-op if it is still
@@ -25,6 +26,7 @@ tags (`vX.Y.Z`) via `hatch-vcs`.
   mkdocs config/template generators.
 
 ### Added
+
 - Declared test dependencies `psutil` and `pytest-benchmark` (used by the
   performance suite).
 - GitHub Actions CI: `push.yml` (ruff + matrix pytest + build) and `release.yml`
@@ -33,5 +35,6 @@ tags (`vX.Y.Z`) via `hatch-vcs`.
 - `CHANGELOG.md`.
 
 ### Changed
+
 - `d361api` dependency pinned to `>=2.2.8` — the version whose nested package
   layout `d361` imports. Earlier published `d361api` (flat layout) is incompatible.

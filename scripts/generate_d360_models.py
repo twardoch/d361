@@ -12,10 +12,10 @@ Usage:
 Examples:
     # Generate models to default location
     python generate_d360_models.py
-    
+
     # Generate to specific directory with forced refresh
     python generate_d360_models.py --output_dir custom/models --force_refresh
-    
+
     # Use custom configuration file
     python generate_d360_models.py --config_file my_config.json
 """
@@ -32,10 +32,10 @@ if __name__ == "__main__":
     import asyncio
     from d361.api.generate_models import generate_models_cli
     import fire
-    
+
     # Use fire to provide CLI interface
     def main(**kwargs):
         """Generate Pydantic models from Document360 OpenAPI specification."""
         return asyncio.run(generate_models_cli(**kwargs))
-    
+
     fire.Fire(main)

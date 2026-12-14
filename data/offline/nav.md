@@ -1,10 +1,11 @@
 Here's the cleaned-up version of your documentation structure with more precise and lively language:
 
----
+______________________________________________________________________
 
 ## Documentation Navigation
 
 ### Getting Started
+
 - [What is Document360?](https://docs.document360.com/docs/document360-getting-started)
 - [Sign up to Document360](https://docs.document360.com/docs/sign-up-to-document-360)
 - [System and browser requirements](https://docs.document360.com/docs/system-and-browser-requirements)
@@ -25,6 +26,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Fair usage policy for bot management](https://docs.document360.com/docs/fair-usage-policy-for-bot-management)
 
 ### Editor Choices
+
 - [Editor choices in Document360](https://docs.document360.com/docs/using-the-text-editor)
 - [Elements of the editor](https://docs.document360.com/docs/elements-of-the-editor)
 - [Markdown editor](https://docs.document360.com/docs/markdown-editor-overview)
@@ -40,6 +42,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Tabs in the Advanced WYSIWYG editor](https://docs.document360.com/docs/tabs-in-the-advanced-wysiwyg-editor)
 
 ### Managing Content
+
 - [Categories and subcategories](https://docs.document360.com/docs/categories-and-subcategories)
   - [Managing categories](https://docs.document360.com/docs/managing-categories)
   - [Category types](https://docs.document360.com/docs/category-types)
@@ -93,6 +96,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Share articles via private link](https://docs.document360.com/docs/share-articles-via-private-link)
 
 ### AI Features
+
 - [Eddy AI customization](https://docs.document360.com/docs/ai-customization)
 - [AI machine translation](https://docs.document360.com/docs/ai-machine-translation)
 - [Eddy AI trust page](https://docs.document360.com/docs/eddy-ai-trust-page)
@@ -123,6 +127,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Prompt engineering tips](https://docs.document360.com/docs/prompt-engineering-tips)
 
 ### File Management
+
 - [Adding folders and files](https://docs.document360.com/docs/adding-folders-and-files)
 - [Folder actions in Drive](https://docs.document360.com/docs/folder-actions-in-drive)
 - [File actions in Drive](https://docs.document360.com/docs/file-actions-in-drive)
@@ -130,6 +135,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
 - [Recent, Starred, and Recycle bin files](https://docs.document360.com/docs/recycle-bin-recent-and-starred-files)
 
 ### Content Tools
+
 - [Workflows](https://docs.document360.com/docs/workflow)
   - [Workflow designer](https://docs.document360.com/docs/workflow-designer)
   - [Managing workflow status](https://docs.document360.com/docs/managing-workflow-status)
@@ -162,6 +168,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Compiling content for PDF](https://docs.document360.com/docs/compliling-content-for-pdf)
 
 ### Analytics
+
 - [Articles analytics](https://docs.document360.com/docs/articles-analytics)
 - [Eddy AI search analytics](https://docs.document360.com/docs/eddy-ai-search-analytics)
 - [Search analytics](https://docs.document360.com/docs/analytics-search)
@@ -173,10 +180,12 @@ Here's the cleaned-up version of your documentation structure with more precise 
 - [Ticket deflector analytics](https://docs.document360.com/docs/ticket-deflector-overview)
 
 ### API Documentation
+
 - [Getting started with API documentation](https://docs.document360.com/docs/api-documentation-getting-started)
 - [Managing API documentation](https://docs.document360.com/docs/manage-api-documentation)
 
 ### Knowledge Base Widget
+
 - [Knowledge base widget - Getting started](https://docs.document360.com/docs/knowledge-base-widget-getting-started)
 - [Installing the Knowledge base widget](https://docs.document360.com/docs/installing-the-knowledge-base-widget)
 - [Edit, Clone, and Delete widget](https://docs.document360.com/docs/edit-clone-and-delete)
@@ -186,6 +195,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
 - [FAQ - Knowledge base widget](https://docs.document360.com/docs/faq-knowledge-base-widget)
 
 ### Knowledge Base Site
+
 - [Knowledge base site 2.0](https://docs.document360.com/docs/knowledge-base-site-20)
 - [Customize site](https://docs.document360.com/docs/customize-site)
   - [KB site 2.0 migration](https://docs.document360.com/docs/kb-site-20-migration)
@@ -232,6 +242,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Adding a new ticket deflector](https://docs.document360.com/docs/adding-a-new-ticket-deflector)
 
 ### Integrations
+
 - [Integrations in Document360](https://docs.document360.com/docs/integrations-getting-started)
 - [Code inclusion and exclusion conditions](https://docs.document360.com/docs/advanced-insertion-rules-in-integration)
 - [Chat](https://docs.document360.com/docs/chat)
@@ -265,6 +276,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Disqus](https://docs.document360.com/docs/disqus)
 
 ### Extensions
+
 - [Document360 Extensions - Getting started](https://docs.document360.com/docs/all-extensions)
 - [Helpdesk](https://docs.document360.com/docs/customer-support)
   - [Freshdesk](https://docs.document360.com/docs/freshdesk)
@@ -311,6 +323,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Phrase](https://docs.document360.com/docs/phrase)
 
 ### Portal Management
+
 - [General project settings](https://docs.document360.com/docs/general-project-settings)
 - [Team auditing](https://docs.document360.com/docs/team-auditing)
 - [Localization & Workspace](https://docs.document360.com/docs/localization-workspace)
@@ -341,6 +354,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [Settings-portal search](https://docs.document360.com/docs/settings-full-portal-search)
 
 ### Domain Management
+
 - [Custom domain mapping](https://docs.document360.com/docs/custom-domain-mapping)
 - [Hosting Document360 on a sub-directory](https://docs.document360.com/docs/document360-on-a-sub-folder)
 - [Nginx server - Subfolder hosting](https://docs.document360.com/docs/nginx-server)
@@ -349,6 +363,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
 - [Apache HTTP server](https://docs.document360.com/docs/apache-http-server)
 
 ### User Management
+
 - [Managing team accounts](https://docs.document360.com/docs/managing-team-account)
 - [Managing team account groups](https://docs.document360.com/docs/team-account-groups-overview-page)
 - [Managing readers](https://docs.document360.com/docs/reader-accounts)
@@ -358,6 +373,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
 - [Account locked](https://docs.document360.com/docs/account-locked)
 
 ### Access Management
+
 - [Roles and permissions](https://docs.document360.com/docs/roles)
 - [Content access](https://docs.document360.com/docs/content-role-and-access)
 - [Block inheritance](https://docs.document360.com/docs/block-inheritance)
@@ -365,6 +381,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
 - [IP restriction](https://docs.document360.com/docs/ip-restriction)
 
 ### Single Sign-On (SSO)
+
 - [Login using SSO - Knowledge base portal](https://docs.document360.com/docs/login-using-sso-knowledge-base-portal)
 - [Login using SSO - Knowledge base site](https://docs.document360.com/docs/login-using-sso-knowledge-base-site)
 - [Inviting or Adding SSO users](https://docs.document360.com/docs/inviting-or-adding-sso-users)
@@ -393,6 +410,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [JWT reader groups](https://docs.document360.com/docs/jwt-reader-groups)
 
 ### Customization
+
 - [How to enlarge the pdf preview in the article?](https://docs.document360.com/docs/how-to-enlarge-the-pdf-preview-in-the-article)
 - [How to change the color of the hyperlinks in Dark mode?](https://docs.document360.com/docs/how-to-change-the-color-of-the-hyperlinks-in-dark-mode)
 - [How to change the highlighted search result color in articles?](https://docs.document360.com/docs/how-to-change-the-highlighted-search-result-color-in-articles)
@@ -434,6 +452,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
 - [How to hide the left navigation bar in the knowledge base site?](https://docs.document360.com/docs/how-to-hide-the-left-navigation-bar-in-knowledge-base-site)
 
 ### Billing & Subscription
+
 - [Plans and pricing](https://docs.document360.com/docs/plans-and-pricing)
 - [Upgrading your subscription plan](https://docs.document360.com/docs/upgrading-your-plan)
 - [Downgrading your subscription plan](https://docs.document360.com/docs/downgrading-your-plan)
@@ -442,6 +461,7 @@ Here's the cleaned-up version of your documentation structure with more precise 
 - [Changing payment information](https://docs.document360.com/docs/changing-payment-information)
 
 ### Release Notes
+
 - [2025](https://docs.document360.com/docs/2025)
   - [February 2025 - 11.1.2](https://docs.document360.com/docs/february-2025-1112)
   - [January 2025 - 11.01.1](https://docs.document360.com/docs/january-2025-1111)
@@ -526,8 +546,9 @@ Here's the cleaned-up version of your documentation structure with more precise 
   - [January 2019](https://docs.document360.com/docs/january-2019)
 
 ### Support
+
 - [Support](https://docs.document360.com/docs/support)
 
---- 
+______________________________________________________________________
 
 Let me know if you'd like this reformatted into a table or grouped differently.

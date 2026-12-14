@@ -71,19 +71,19 @@ asyncio.run(main())
 
 ## Options
 
-| Option | Description |
-|--------|-------------|
-| `--map-url` | URL of the sitemap.xml file |
-| `--nav-url` | Navigation page URL (if different from sitemap URLs) |
-| `--output-dir` | Output directory (defaults to domain name) |
-| `--css-file` | Custom CSS file path |
-| `--effort` | Processing level (1-3, higher = more aggressive) |
-| `--max-concurrent` | Maximum concurrent requests |
-| `--retries` | Retry attempts for failed requests |
-| `--timeout` | Page load timeout in seconds |
-| `--verbose` | Enable verbose logging |
-| `--test` | Test mode with limited output |
-| `--pause` | Delay between requests in seconds |
+| Option             | Description                                          |
+| ------------------ | ---------------------------------------------------- |
+| `--map-url`        | URL of the sitemap.xml file                          |
+| `--nav-url`        | Navigation page URL (if different from sitemap URLs) |
+| `--output-dir`     | Output directory (defaults to domain name)           |
+| `--css-file`       | Custom CSS file path                                 |
+| `--effort`         | Processing level (1-3, higher = more aggressive)     |
+| `--max-concurrent` | Maximum concurrent requests                          |
+| `--retries`        | Retry attempts for failed requests                   |
+| `--timeout`        | Page load timeout in seconds                         |
+| `--verbose`        | Enable verbose logging                               |
+| `--test`           | Test mode with limited output                        |
+| `--pause`          | Delay between requests in seconds                    |
 
 ## Development
 

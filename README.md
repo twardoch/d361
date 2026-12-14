@@ -12,6 +12,7 @@
 D361 creates offline versions of Document360 knowledge bases and other sitemap-based documentation sites. It's the foundation of the Document360 unified toolkit, designed for reliability and performance.
 
 **Quick Start:**
+
 ```bash
 # Install and generate offline docs in one command
 pip install d361 && playwright install chromium
@@ -23,6 +24,7 @@ chmod +x d361-offline && ./d361-offline all --map-url="https://docs.example.com/
 ```
 
 **Key Features:**
+
 - Complete documentation capture
 - Multi-strategy sitemap parsing with fallbacks
 - Browser automation for dynamic content
@@ -30,7 +32,7 @@ chmod +x d361-offline && ./d361-offline all --map-url="https://docs.example.com/
 - Concurrent downloads with retry logic
 - Preserved navigation structure
 
----
+______________________________________________________________________
 
 ## What is D361?
 
@@ -42,28 +44,31 @@ Automate downloading of entire documentation sites and converting them into offl
 **The D361 Workflow:**
 
 1. Multi-strategy sitemap discovery
-2. Navigation structure extraction
-3. Concurrent content fetching
-4. Multi-format processing
-5. Structured organization
+1. Navigation structure extraction
+1. Concurrent content fetching
+1. Multi-format processing
+1. Structured organization
 
 **Result:** A complete, self-contained documentation snapshot that works offline.
 
 ## Who Uses D361?
 
 **Enterprise Documentation Teams:**
+
 - **Technical Writers** - Archive versions, offline reviews, distribution packages
 - **DevOps Engineers** - Integration into deployment pipelines
 - **Support Engineers** - Instant access to knowledge bases
 - **Compliance Teams** - Immutable snapshots for regulatory requirements
 
 **Development & Integration:**
+
 - **Software Developers** - Bundle documentation with applications
 - **System Integrators** - Deploy in air-gapped environments
 - **CI/CD Pipelines** - Automated documentation processing
 - **Documentation Toolkit Builders** - Foundation component (used in `vexy-help`)
 
 **Specialized Use Cases:**
+
 - **Industrial/Manufacturing** - Factory floor access
 - **Healthcare/Government** - Regulated environments
 - **Field Service** - Remote locations with limited connectivity
@@ -72,18 +77,21 @@ Automate downloading of entire documentation sites and converting them into offl
 ## Why Choose D361?
 
 **Technical Excellence:**
+
 - Handles complex documentation sites with dynamic content
 - Concurrent processing with intelligent retries
 - Multiple fallback strategies for content extraction
 - Outputs HTML, Markdown, and combined formats
 
 **Real-World Reliability:**
+
 - Tested on large-scale sites with thousands of pages
 - Playwright techniques handle cookie banners and virtual scrolling
 - Preserves navigation structure, styling, and cross-references
 - Comprehensive error handling for partial success
 
 **Integration-Friendly:**
+
 - Works independently
 - Clean programmatic interface
 - Docker-friendly with minimal resource requirements
@@ -92,6 +100,7 @@ Automate downloading of entire documentation sites and converting them into offl
 ## Core Features & Capabilities
 
 ### Complete Documentation Extraction
+
 D361 captures entire documentation ecosystems:
 
 ```python
@@ -109,6 +118,7 @@ urls = await parse_sitemap("https://docs.example.com", strategy="stealth")
 ```
 
 **What gets captured:**
+
 - All article content (HTML + Markdown)
 - Complete navigation hierarchy
 - Referenced images and media
@@ -116,6 +126,7 @@ urls = await parse_sitemap("https://docs.example.com", strategy="stealth")
 - Original styling and CSS (optional)
 
 ### Multi-Strategy Sitemap Parsing
+
 Robust discovery mechanisms ensure content extraction:
 
 ```python
@@ -134,13 +145,15 @@ await offline_gen.prep()  # Intelligent sitemap discovery and parsing
 ```
 
 **Parsing Strategies:**
+
 1. Direct navigation via HTTP GET
-2. Stealth browser automation
-3. aiohttp-based lightweight parsing
-4. Robots.txt discovery
-5. Google cache fallback
+1. Stealth browser automation
+1. aiohttp-based lightweight parsing
+1. Robots.txt discovery
+1. Google cache fallback
 
 ### Advanced Browser Automation
+
 Playwright handles modern web complexity:
 
 ```python
@@ -170,6 +183,7 @@ async with setup_browser(**browser_config) as browser:
 ```
 
 **Capabilities:**
+
 - Cookie banner dismissal
 - Virtual scrolling content loading
 - Dynamic tree expansion
@@ -177,6 +191,7 @@ async with setup_browser(**browser_config) as browser:
 - Retry logic for failures
 
 ### Multi-Format Output Generation
+
 Flexible output formats for different needs:
 
 ```python
@@ -200,6 +215,7 @@ await offline_gen.all()  # Generate all formats
 ```
 
 **Generated Output Structure:**
+
 ```
 offline_docs/docs.example.com/
 ├── prep.json              # Sitemap discovery metadata
@@ -220,6 +236,7 @@ offline_docs/docs.example.com/
 ```
 
 ### Performance-Optimized Processing
+
 Enterprise-grade performance with intelligent resource management:
 
 ```python
@@ -243,6 +260,7 @@ print(f"Processed {len(result['content'])} pages in {processing_time:.2f}s")
 ```
 
 **Performance Features:**
+
 - Concurrent downloads (default: 5 concurrent)
 - Exponential backoff with `tenacity`
 - Memory-efficient streaming processing
@@ -254,6 +272,7 @@ print(f"Processed {len(result['content'])} pages in {processing_time:.2f}s")
 D361 can be installed in multiple ways:
 
 #### Quick Installation
+
 ```bash
 curl -sSL https://raw.githubusercontent.com/twardoch/d361/main/scripts/install.sh | bash
 ```
@@ -261,18 +280,21 @@ curl -sSL https://raw.githubusercontent.com/twardoch/d361/main/scripts/install.s
 #### Manual Installation
 
 **Via pip:**
+
 ```bash
 pip install d361
 playwright install chromium
 ```
 
 **Via uv:**
+
 ```bash
 uv pip install d361
 playwright install chromium
 ```
 
 **Binary Download:**
+
 ```bash
 # Linux
 curl -L -o d361-offline https://github.com/twardoch/d361/releases/latest/download/d361-offline-ubuntu-latest
@@ -313,32 +335,39 @@ The package provides a command-line interface `d361-offline` with several operat
 
 **1. `all` (Recommended):**
 Runs the entire process: preparation, fetching, and building.
+
 ```bash
 d361-offline all --map-url="https://docs.example.com/sitemap-en.xml" --output-dir="my_offline_docs"
 ```
-*   `--map-url`: (Required) Documentation sitemap URL.
-*   `--output-dir`: (Optional) Output directory. Defaults to domain-named folder.
-*   `--style`: (Optional) Custom CSS file for HTML output.
-*   `--nav-url`: (Optional) Page to extract navigation from.
+
+- `--map-url`: (Required) Documentation sitemap URL.
+- `--output-dir`: (Optional) Output directory. Defaults to domain-named folder.
+- `--style`: (Optional) Custom CSS file for HTML output.
+- `--nav-url`: (Optional) Page to extract navigation from.
 
 **2. Individual Steps:**
 
-*   **`prep`**: Parses sitemap and extracts navigation.
-    ```bash
-    d361-offline prep --map-url="https://docs.example.com/sitemap-en.xml" --output-dir="my_docs"
-    ```
-    Creates `prep.json`.
+- **`prep`**: Parses sitemap and extracts navigation.
 
-*   **`fetch`**: Downloads content for all URLs.
-    ```bash
-    d361-offline fetch --prep-file="my_docs/prep.json" --output-dir="my_docs"
-    ```
-    Creates `fetch.json` and saves individual pages.
+  ```bash
+  d361-offline prep --map-url="https://docs.example.com/sitemap-en.xml" --output-dir="my_docs"
+  ```
 
-*   **`build`**: Generates combined documentation files.
-    ```bash
-    d361-offline build --fetch-file="my_docs/fetch.json" --output-dir="my_docs" --style="path/to/custom.css"
-    ```
+  Creates `prep.json`.
+
+- **`fetch`**: Downloads content for all URLs.
+
+  ```bash
+  d361-offline fetch --prep-file="my_docs/prep.json" --output-dir="my_docs"
+  ```
+
+  Creates `fetch.json` and saves individual pages.
+
+- **`build`**: Generates combined documentation files.
+
+  ```bash
+  d361-offline build --fetch-file="my_docs/fetch.json" --output-dir="my_docs" --style="path/to/custom.css"
+  ```
 
 **Getting Help:**
 Use `d361-offline <command> --help` for options.
@@ -394,19 +423,19 @@ if __name__ == "__main__":
 
 Behavior controlled by `Config` model (see `src/d361/offline/config.py`):
 
-| Option | CLI Argument | Description | Default |
-|--------|-------------|-------------|---------|
-| `map_url` | `--map-url` | Sitemap URL | Required |
-| `nav_url` | `--nav-url` | Navigation extraction URL | None |
-| `output_dir` | `--output-dir` | Base output directory | Current directory |
-| `css_file` | `--style` | Custom CSS file | None |
-| `effort` | `--effort` | Aggressive sitemap mapping | `False` |
-| `max_concurrent` | `--parallel` | Concurrent downloads | 5 |
-| `retries` | `--retries` | Retry attempts | 3 |
-| `timeout` | `--timeout` | Page load timeout | 60 |
-| `verbose` | `--verbose` | Verbose logging | `False` |
-| `test` | `--test` | Test mode (5 items) | `False` |
-| `pause` | `--wait` | Navigation extraction pause | `False` |
+| Option           | CLI Argument   | Description                 | Default           |
+| ---------------- | -------------- | --------------------------- | ----------------- |
+| `map_url`        | `--map-url`    | Sitemap URL                 | Required          |
+| `nav_url`        | `--nav-url`    | Navigation extraction URL   | None              |
+| `output_dir`     | `--output-dir` | Base output directory       | Current directory |
+| `css_file`       | `--style`      | Custom CSS file             | None              |
+| `effort`         | `--effort`     | Aggressive sitemap mapping  | `False`           |
+| `max_concurrent` | `--parallel`   | Concurrent downloads        | 5                 |
+| `retries`        | `--retries`    | Retry attempts              | 3                 |
+| `timeout`        | `--timeout`    | Page load timeout           | 60                |
+| `verbose`        | `--verbose`    | Verbose logging             | `False`           |
+| `test`           | `--test`       | Test mode (5 items)         | `False`           |
+| `pause`          | `--wait`       | Navigation extraction pause | `False`           |
 
 *Note: Output directory behavior - if `map_url` is `https://docs.example.com/...` and `output_dir` is `my_docs`, actual path becomes `my_docs/docs.example.com/`.*
 
@@ -432,6 +461,7 @@ output_dir/your_domain_com/
     ├── page-slug-2.md
     └── ...
 ```
+
 Custom CSS copied to `html/assets/` and linked in `all_docs.html`.
 
 ## Part 2: Technical Deep-Dive
@@ -444,80 +474,92 @@ D361 operates in three asynchronous phases: **Prep**, **Fetch**, and **Build**.
 
 **Core Workflow:**
 
-1.  **Prep Phase:**
-    *   Parses sitemap to get unique page URLs
-    *   Extracts navigation structure
-    *   Saves data to `prep.json`
-    *   Generates `nav.json`, `nav.html`, and `nav.md`
+1. **Prep Phase:**
 
-2.  **Fetch Phase:**
-    *   Reads `prep.json`
-    *   Fetches content for each URL (title, HTML, Markdown)
-    *   Saves individual pages to `html/<slug>.html` and `md/<slug>.md`
-    *   Saves all content to `fetch.json`
+   - Parses sitemap to get unique page URLs
+   - Extracts navigation structure
+   - Saves data to `prep.json`
+   - Generates `nav.json`, `nav.html`, and `nav.md`
 
-3.  **Build Phase:**
-    *   Reads `fetch.json`
-    *   Generates `all_docs.html`: single HTML file with navigation and styling
-    *   Generates `all_docs.md`: single Markdown file with table of contents
+1. **Fetch Phase:**
+
+   - Reads `prep.json`
+   - Fetches content for each URL (title, HTML, Markdown)
+   - Saves individual pages to `html/<slug>.html` and `md/<slug>.md`
+   - Saves all content to `fetch.json`
+
+1. **Build Phase:**
+
+   - Reads `fetch.json`
+   - Generates `all_docs.html`: single HTML file with navigation and styling
+   - Generates `all_docs.md`: single Markdown file with table of contents
 
 **Key Components:**
 
-*   **Configuration (`src/d361/offline/config.py`):**
-    *   `Config` class manages settings with Pydantic validation
-    *   Computes defaults and provides output file paths
+- **Configuration (`src/d361/offline/config.py`):**
 
-*   **Main Orchestrator (`src/d361/offline/d361_offline.py`):**
-    *   `D361Offline` class coordinates all operations
-    *   Methods: `prep()`, `fetch()`, `build()`, `all()`
+  - `Config` class manages settings with Pydantic validation
+  - Computes defaults and provides output file paths
 
-*   **Command Line Interface (`src/d361/offline/__main__.py`):**
-    *   Exposes `D361Offline` methods via `fire` library
-    *   CLI commands: `prep`, `fetch`, `build`, `all`
+- **Main Orchestrator (`src/d361/offline/d361_offline.py`):**
 
-*   **Sitemap Parsing (`src/d361/offline/parser.py`):**
-    *   `parse_sitemap` extracts URLs from sitemap.xml
-    *   Multiple strategies for robustness:
-        1.  Direct Playwright navigation
-        2.  Playwright with stealth techniques
-        3.  Direct HTTP GET with `aiohttp`
-        4.  Robots.txt discovery
-        5.  Google cache fallback
-    *   Uses `BeautifulSoup` with `lxml` parser
+  - `D361Offline` class coordinates all operations
+  - Methods: `prep()`, `fetch()`, `build()`, `all()`
 
-*   **Navigation Extraction (`src/d361/offline/navigation.py`):**
-    *   `extract_navigation` uses Playwright to load navigation page
-    *   Complex interaction due to Document360's dynamic UI:
-        *   Cookie/consent banner dismissal
-        *   Tree expansion via `expand_navigation_tree`
-        *   `expand_all_items` scrolls and clicks expand icons recursively
-        *   Structure parsing with `extract_tree_structure`
-    *   Fallback mechanisms for non-standard selectors
+- **Command Line Interface (`src/d361/offline/__main__.py`):**
 
-*   **Content Processing (`src/d361/offline/content.py`, `D361Offline.process_url`):**
-    *   `process_url` launches Playwright page for each URL
-    *   `extract_page_content`:
-        *   Navigates to URL
-        *   Dismisses cookie banners
-        *   Waits for network idle and rendering
-        *   Extracts title and content
-        *   Converts HTML to Markdown with `markdownify`
-    *   Saves content to `html/<slug>.html` and `md/<slug>.md`
+  - Exposes `D361Offline` methods via `fire` library
+  - CLI commands: `prep`, `fetch`, `build`, `all`
 
-*   **Browser Automation (`src/d361/offline/browser.py`):**
-    *   `setup_browser`: Configures Playwright with realistic arguments
-    *   `scroll_to_bottom`: Handles virtual scrolling
-    *   `expand_all_items`: Recursively expands tree nodes
+- **Sitemap Parsing (`src/d361/offline/parser.py`):**
 
-*   **Output Generation (`D361Offline._generate_combined_files`, `src/d361/offline/generator.py`):**
-    *   `_generate_combined_files` creates `all_docs.html` and `all_docs.md`
-    *   HTML includes navigation and custom/default CSS
-    *   Markdown includes table of contents and article content
-    *   `generator.py` handles directory creation
+  - `parse_sitemap` extracts URLs from sitemap.xml
+  - Multiple strategies for robustness:
+    1. Direct Playwright navigation
+    1. Playwright with stealth techniques
+    1. Direct HTTP GET with `aiohttp`
+    1. Robots.txt discovery
+    1. Google cache fallback
+  - Uses `BeautifulSoup` with `lxml` parser
 
-*   **Error Handling:**
-    *   `tenacity` library provides exponential backoff retries
-    *   Individual URL errors don't stop entire batch processing
+- **Navigation Extraction (`src/d361/offline/navigation.py`):**
+
+  - `extract_navigation` uses Playwright to load navigation page
+  - Complex interaction due to Document360's dynamic UI:
+    - Cookie/consent banner dismissal
+    - Tree expansion via `expand_navigation_tree`
+    - `expand_all_items` scrolls and clicks expand icons recursively
+    - Structure parsing with `extract_tree_structure`
+  - Fallback mechanisms for non-standard selectors
+
+- **Content Processing (`src/d361/offline/content.py`, `D361Offline.process_url`):**
+
+  - `process_url` launches Playwright page for each URL
+  - `extract_page_content`:
+    - Navigates to URL
+    - Dismisses cookie banners
+    - Waits for network idle and rendering
+    - Extracts title and content
+    - Converts HTML to Markdown with `markdownify`
+  - Saves content to `html/<slug>.html` and `md/<slug>.md`
+
+- **Browser Automation (`src/d361/offline/browser.py`):**
+
+  - `setup_browser`: Configures Playwright with realistic arguments
+  - `scroll_to_bottom`: Handles virtual scrolling
+  - `expand_all_items`: Recursively expands tree nodes
+
+- **Output Generation (`D361Offline._generate_combined_files`, `src/d361/offline/generator.py`):**
+
+  - `_generate_combined_files` creates `all_docs.html` and `all_docs.md`
+  - HTML includes navigation and custom/default CSS
+  - Markdown includes table of contents and article content
+  - `generator.py` handles directory creation
+
+- **Error Handling:**
+
+  - `tenacity` library provides exponential backoff retries
+  - Individual URL errors don't stop entire batch processing
 
 ### Development Environment
 
@@ -525,82 +567,95 @@ Project uses [Hatch](https://hatch.pypa.io/) for dependency management and [uv](
 
 **Setup:**
 
-1.  **Install Hatch and uv**:
-    ```bash
-    curl -LsSf https://astral.sh/uv/install.sh | sh
-    uv pip install hatch
-    ```
+1. **Install Hatch and uv**:
 
-2.  **Create/Activate Environment**:
-    ```bash
-    hatch shell
-    ```
-    *   Creates isolated virtual environment
-    *   Installs dependencies using `uv`
+   ```bash
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+   uv pip install hatch
+   ```
 
-3.  **Install Playwright Browsers**:
-    ```bash
-    playwright install
-    ```
+1. **Create/Activate Environment**:
+
+   ```bash
+   hatch shell
+   ```
+
+   - Creates isolated virtual environment
+   - Installs dependencies using `uv`
+
+1. **Install Playwright Browsers**:
+
+   ```bash
+   playwright install
+   ```
 
 **Running Tasks:**
 
-*   **Run Tests**:
-    ```bash
-    hatch run test:test-cov    # With coverage
-    hatch run test:test        # Without coverage
-    ```
+- **Run Tests**:
 
-*   **Linting and Formatting**:
-    ```bash
-    hatch run lint:fix         # Format and fix
-    hatch run lint:style       # Check style
-    hatch run lint:typing      # Type checking
-    hatch run lint:all         # All checks
-    ```
+  ```bash
+  hatch run test:test-cov    # With coverage
+  hatch run test:test        # Without coverage
+  ```
 
-*   **Pre-commit Hooks**:
-    ```bash
-    pre-commit install
-    ```
+- **Linting and Formatting**:
+
+  ```bash
+  hatch run lint:fix         # Format and fix
+  hatch run lint:style       # Check style
+  hatch run lint:typing      # Type checking
+  hatch run lint:all         # All checks
+  ```
+
+- **Pre-commit Hooks**:
+
+  ```bash
+  pre-commit install
+  ```
 
 ### Coding and Contribution Guidelines
 
 Contributions welcome. Follow these guidelines:
 
-1.  **Branching:**
-    *   Create branches from `main` (e.g., `feat/add-feature`, `fix/bug-name`)
+1. **Branching:**
 
-2.  **Code Quality:**
-    *   Format with Ruff: `hatch run lint:fix`
-    *   Lint with Ruff: `hatch run lint:style`
-    *   Type check with MyPy: `hatch run lint:typing`
-    *   Write idiomatic Python with docstrings and comments
+   - Create branches from `main` (e.g., `feat/add-feature`, `fix/bug-name`)
 
-3.  **Commit Messages:**
-    *   Follow [Conventional Commits](https://www.conventionalcommits.org/)
-    *   Examples:
-        *   `feat: add support for Confluence sitemap parsing`
-        *   `fix: improve resilience of cookie banner dismissal`
-        *   `docs: update README with advanced usage examples`
-        *   `refactor: simplify content extraction logic`
-        *   `test: add unit tests for slug generation`
+1. **Code Quality:**
 
-4.  **Testing:**
-    *   Write `pytest` tests for new features
-    *   Place tests in `tests/` directory
-    *   Check coverage: `hatch run test:test-cov`
-    *   Ensure all tests pass locally
+   - Format with Ruff: `hatch run lint:fix`
+   - Lint with Ruff: `hatch run lint:style`
+   - Type check with MyPy: `hatch run lint:typing`
+   - Write idiomatic Python with docstrings and comments
 
-5.  **Pull Requests:**
-    *   Submit against `main` branch
-    *   Provide clear title and description
-    *   Explain changes and link issues
-    *   Ensure CI checks pass
+1. **Commit Messages:**
 
-6.  **Dependencies:**
-    *   Minimize new dependencies
-    *   Add to `pyproject.toml` under appropriate section
+   - Follow [Conventional Commits](https://www.conventionalcommits.org/)
+   - Examples:
+     - `feat: add support for Confluence sitemap parsing`
+     - `fix: improve resilience of cookie banner dismissal`
+     - `docs: update README with advanced usage examples`
+     - `refactor: simplify content extraction logic`
+     - `test: add unit tests for slug generation`
+
+1. **Testing:**
+
+   - Write `pytest` tests for new features
+   - Place tests in `tests/` directory
+   - Check coverage: `hatch run test:test-cov`
+   - Ensure all tests pass locally
+
+1. **Pull Requests:**
+
+   - Submit against `main` branch
+   - Provide clear title and description
+   - Explain changes and link issues
+   - Ensure CI checks pass
+
+1. **Dependencies:**
+
+   - Minimize new dependencies
+   - Add to `pyproject.toml` under appropriate section
 
 ### Releases
 
@@ -611,6 +666,7 @@ D361 follows [Semantic Versioning](https://semver.org/) with multiple distributi
 - **Source Code**: Available on GitHub
 
 Each release includes:
+
 - Source distribution
 - Wheel distribution
 - Standalone binaries
@@ -626,10 +682,11 @@ git push origin v1.0.0
 ```
 
 CI/CD pipeline:
+
 1. Runs comprehensive tests
-2. Builds packages and binaries
-3. Publishes to PyPI
-4. Creates GitHub release
+1. Builds packages and binaries
+1. Publishes to PyPI
+1. Creates GitHub release
 
 See [DEVELOPMENT.md](DEVELOPMENT.md) for detailed guidelines.
 

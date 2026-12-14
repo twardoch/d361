@@ -2,7 +2,7 @@ The tool:
 
 - map: url = "https://docs.document360.com/sitemap-en.xml" # sitemap defining job scope (all links)
 - nav: url # page to gather navigation, uses first sitemap link if not provided
-- dir: str | Path # work folder, defaults to cwd + domain of map url (e.g., "./site.document360.com") 
+- dir: str | Path # work folder, defaults to cwd + domain of map url (e.g., "./site.document360.com")
 - css: str | Path # path to CSS file for site.html, defaults to `d361_offline`
 - effort: bool = False # attempt to mirror all map links in navigation
 

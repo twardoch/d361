@@ -196,6 +196,7 @@ Versions come from Git tags via `hatch-vcs`:
 ### Release Steps
 
 1. **Prepare Release**
+
    ```bash
    git checkout main
    git pull origin main
@@ -203,12 +204,14 @@ Versions come from Git tags via `hatch-vcs`:
    ./scripts/build.sh
    ```
 
-2. **Create Release**
+1. **Create Release**
+
    ```bash
    ./scripts/release.sh --version 1.0.0
    ```
 
-3. **Verify Release**
+1. **Verify Release**
+
    - Check GitHub Actions
    - Confirm PyPI upload
    - Test binary downloads
@@ -301,31 +304,36 @@ chmod +x d361-offline
 ### Development Workflow
 
 1. **Fork and Clone**
+
    ```bash
    git clone https://github.com/YOUR-USERNAME/d361.git
    cd d361
    ```
 
-2. **Create Feature Branch**
+1. **Create Feature Branch**
+
    ```bash
    git checkout -b feature/your-feature-name
    ```
 
-3. **Develop and Test**
+1. **Develop and Test**
+
    ```bash
    # Make changes
    ./scripts/test.sh
    ./scripts/build.sh
    ```
 
-4. **Commit and Push**
+1. **Commit and Push**
+
    ```bash
    git add .
    git commit -m "feat: add your feature description"
    git push origin feature/your-feature-name
    ```
 
-5. **Create Pull Request**
+1. **Create Pull Request**
+
    - Target `main` branch
    - Describe changes clearly
    - Ensure CI passes
@@ -355,22 +363,26 @@ refactor: improve code structure
 ### Common Issues
 
 1. **Playwright Browser Issues**
+
    ```bash
    playwright install chromium
    ```
 
-2. **Build Failures**
+1. **Build Failures**
+
    ```bash
    ./scripts/build.sh --clean
    ./scripts/build.sh
    ```
 
-3. **Test Failures**
+1. **Test Failures**
+
    ```bash
    hatch run test:test tests/offline/test_parser.py -v
    ```
 
-4. **Version Issues**
+1. **Version Issues**
+
    ```bash
    git describe --tags --abbrev=0
    hatch version
